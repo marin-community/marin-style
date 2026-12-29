@@ -44,5 +44,5 @@ jobs:
             If you would like to continue working on this, please reopen it or create a new PR.
           remove-stale-when-updated: true
           operations-per-run: 300
-          exempt-issue-labels: pinned,security,bug,enhancement
+          exempt-issue-labels: pinned,security,bug,enhancement,community-eval
           exempt-pr-labels: pinned,security,work-in-progress,wip
