@@ -292,8 +292,8 @@ be maintained in this repository.
 receive a warning after 83 inactive days and close seven days later. Pull requests
 receive a warning after 23 inactive days and close seven days later. Activity
 removes the `stale` label and restarts the timer. Issues labeled `pinned`,
-`security`, `bug`, or `enhancement` are exempt; pull requests labeled `pinned`,
-`security`, `work-in-progress`, or `wip` are exempt.
+`security`, `bug`, `enhancement`, or `community-eval` are exempt. Pull requests
+labeled `pinned`, `security`, `work-in-progress`, or `wip` are exempt.
 
 Add this caller to the consumer's default branch as
 `.github/workflows/marin-stale.yaml`:
